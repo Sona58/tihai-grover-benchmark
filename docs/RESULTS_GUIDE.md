@@ -18,12 +18,12 @@ configuration: **`USER_original_rule`** = corpus-observed transitions with no im
 | `04_transpile_crosscheck__*.csv` | 04 | Full Qiskit compilation (ancilla-free) vs the Toffoli-ladder model |
 | `04_sensitivity__*.csv` | 04 | Grover cost if one Toffoli costs 0.01 ... 1000 classical checks |
 | `env_report.json` | 00 | Hardware and package versions of the run |
-| `sandbox_linux/07_corpus_robustness.csv` | 07 | Leave-one-taal-out variants: allowed pairs, K(d), r, Toffolis, reverse-construction cost, break-even factors for d = 4, 8, 12 |
+| `07_corpus_robustness.csv` | 07 | Leave-one-taal-out variants: allowed pairs, K(d), r, Toffolis, reverse-construction cost, break-even factors for d = 4, 8, 12 |
 
 Derived quantities: the **break-even factor** is beta_d = (expected Grover Toffoli gates) / (mean checks of reverse construction);
 it is computed from `04_grover_resources__*.csv` (`Toffoli_total_K_known`) and `03_baselines_main__*.csv` (`BTR_mean`).
 
-## Rule-based composition (script 08; `sandbox_linux/`)
+## Rule-based composition (script 08)
 
 | File | Contents |
 |---|---|

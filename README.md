@@ -88,8 +88,6 @@ repeated bols although the baseline rule forbids repeats; the bol notation has n
 qualitative conclusions were tested against these issues (scripts 03 with `predicate_user_allow_self.json`, and 07), but the exact
 count 3^(d-1) holds only for the full corpus. Details: `corpus/README.md`.
 
-`results_paper/sandbox_linux/` holds the outputs of scripts 07 and 08 from a Linux container; see `results_paper/PROVENANCE.md`.
-
 ## Citation
 
 Please cite the article (see `CITATION.cff`) and, for the code and data, the Zenodo record of the release you use.

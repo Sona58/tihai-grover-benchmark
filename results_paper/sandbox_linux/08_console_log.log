@@ -1,0 +1,76 @@
+
+==============================================================================
+Part A - qgMuse rule (3 variables): N = 8
+==============================================================================
+solutions (x0,x1,x2): [(0, 0, 0)]  ->  K = 1
+r=1: P analytic = 0.78125, P circuit = 0.78125 (err 5.6e-16) | expected Toffoli-equivalents until success = 2.56
+r=2: P analytic = 0.94531, P circuit = 0.94531 (err 2.0e-15) | expected Toffoli-equivalents until success = 4.23
+Kirke reports ~77% (simulator) and ~52% (ibmqx4) for one iteration; analytic r=1: 78.1%
+Classical cost of the same rule: 3 literal/XOR constraints (affine), i.e. 3 elementary operations, or 1 table lookup.
+
+==============================================================================
+Part B - Kirke's Eq. (8): 12 inputs, N = 4096 (sr7 does not occur in the equation)
+==============================================================================
+AND_before_XOR: K = 3920 of 4096 (95.7% marked); random sampling needs 1.04 draws on average; Grover r_opt = 0 (P = 0.957); Kirke's worst case: 4096
+XOR_before_AND: K = 3856 of 4096 (94.1% marked); random sampling needs 1.06 draws on average; Grover r_opt = 0 (P = 0.941); Kirke's worst case: 4096
+
+==============================================================================
+Part C - random rule systems in the grammar of Kirke's Eq. (8): Grover (gate level) vs backtracking and CDCL
+==============================================================================
+family  D n=12: 15 instances (0 skipped: K above cap), 0.1s
+family  D n=16: 15 instances (0 skipped: K above cap), 0.1s
+family  D n=20: 15 instances (0 skipped: K above cap), 2.1s
+family C1 n=12: 15 instances (0 skipped: K above cap), 0.3s
+family C1 n=16: 15 instances (0 skipped: K above cap), 1.1s
+family C1 n=20: 15 instances (0 skipped: K above cap), 6.8s
+family C1 n=28: 15 instances (14 skipped: K above cap), 2.4s
+family C1 n=36: 0 instances (46 skipped: K above cap), 4.8s
+family C2 n=12: 15 instances (0 skipped: K above cap), 0.9s
+family C2 n=16: 15 instances (0 skipped: K above cap), 4.9s
+family C2 n=20: 15 instances (0 skipped: K above cap), 36.2s
+family C2 n=28: 15 instances (0 skipped: K above cap), 0.1s
+family C2 n=36: 15 instances (0 skipped: K above cap), 1.0s
+           instances  median_marked_fraction  median_random_draws  median_grover_oracle_calls  median_grover_toffolis  median_naive_backtracking_nodes  median_cdcl_propagations  median_cdcl_conflicts  median_cdcl_ms  median_break_even_factor  min_break_even_factor
+family n                                                                                                                                                                                                                                                                
+C1     12         15                   0.009         1.137780e+02                       8.018            9.060320e+02                            65.50                      55.0                    1.0             0.0                    13.801                 10.288
+       16         15                   0.002         4.890750e+02                      17.003            2.601399e+03                           133.50                      67.0                    1.0             0.0                    36.055                 18.716
+       20         15                   0.000         2.001099e+03                      35.010            6.756841e+03                           379.85                      83.0                    1.0             0.0                    77.705                 29.410
+       28         15                   0.000         8.274829e+04                     225.002            6.142554e+04                              NaN                     125.0                    1.0             0.0                   510.079                254.493
+C2     12         15                   0.001         6.826670e+02                      20.000            3.220005e+03                           142.60                     105.0                    1.0             0.0                    37.318                 13.363
+       16         15                   0.000         3.276800e+04                     142.002            3.081441e+04                           720.90                     215.0                    6.0             0.0                   137.938                 38.301
+       20         15                   0.000         1.048576e+05                     254.000            6.934208e+04                          2678.10                     167.0                    3.0             0.0                   351.000                147.982
+       28         15                   0.000         1.278264e+07                    2808.000            1.081080e+06                              NaN                     392.0                    6.0             0.0                  3050.385                527.732
+       36         15                   0.000         1.857283e+09                   33847.000            1.682196e+07                              NaN                     725.0                   14.0             0.0                 21974.930               5887.768
+D      12         15                   0.973         1.028000e+00                       1.028                     NaN                             7.20                      23.0                    0.0             0.0                       NaN                    NaN
+       16         15                   0.988         1.012000e+00                       1.012                     NaN                             8.00                      30.0                    0.0             0.0                       NaN                    NaN
+       20         15                   0.997         1.003000e+00                       1.003                     NaN                             8.10                      37.0                    0.0             0.0                       NaN                    NaN
+
+==============================================================================
+Part D - melody-level registral-direction rule (window of 3 notes), W = 15 white notes
+==============================================================================
+DP count == brute-force count for d = 3, 4, 5
+d= 3 N=3.375e+03 K=2.1900e+02 marked=6.49e-02 | Grover r*=   3 (calls     3.2) | forward construction    4.0 checks | DP count 3375 lookups
+d= 4 N=5.062e+04 K=7.3900e+02 marked=1.46e-02 | Grover r*=   6 (calls     6.0) | forward construction    7.8 checks | DP count 6750 lookups
+d= 5 N=7.594e+05 K=2.4690e+03 marked=3.25e-03 | Grover r*=  13 (calls    13.0) | forward construction   12.2 checks | DP count 10125 lookups
+d= 6 N=1.139e+07 K=8.2690e+03 marked=7.26e-04 | Grover r*=  29 (calls    29.0) | forward construction   15.8 checks | DP count 13500 lookups
+d= 7 N=1.709e+08 K=2.7687e+04 marked=1.62e-04 | Grover r*=  61 (calls    61.0) | forward construction   20.2 checks | DP count 16875 lookups
+d= 8 N=2.563e+09 K=9.2681e+04 marked=3.62e-05 | Grover r*= 130 (calls   130.0) | forward construction   23.8 checks | DP count 20250 lookups
+d= 9 N=3.844e+10 K=3.1003e+05 marked=8.06e-06 | Grover r*= 276 (calls   276.0) | forward construction   27.6 checks | DP count 23625 lookups
+d=10 N=5.767e+11 K=1.0362e+06 marked=1.80e-06 | Grover r*= 585 (calls   585.0) | forward construction   31.3 checks | DP count 27000 lookups
+d=11 N=8.650e+12 K=3.4599e+06 marked=4.00e-07 | Grover r*=1241 (calls  1241.0) | forward construction   35.7 checks | DP count 30375 lookups
+d=12 N=1.297e+14 K=1.1546e+07 marked=8.90e-08 | Grover r*=2632 (calls  2632.0) | forward construction   39.9 checks | DP count 33750 lookups
+
+==============================================================================
+Part E - affine rule systems (XOR / literal constraints) solved by Gaussian elimination over GF(2)
+==============================================================================
+qgMuse rule as affine system: rank 3, consistent True, K = 2^(3-3) = 1
+brute-force solution count equals 2^(n-rank) for n = 10, 14
+n= 20: rank  19, K = 2^1, elimination     85 row-XORs (0.08 ms) | Grover needs r* = 5.680e+02 iterations (P = 1.000)
+n= 40: rank  36, K = 2^4, elimination    240 row-XORs (0.33 ms) | Grover needs r* = 2.059e+05 iterations (P = 1.000)
+n= 60: rank  57, K = 2^3, elimination    703 row-XORs (0.72 ms) | Grover needs r* = 2.982e+08 iterations (P = 1.000)
+n= 80: rank  77, K = 2^3, elimination    893 row-XORs (1.44 ms) | Grover needs r* = 3.053e+11 iterations (P = 1.000)
+n=100: rank  93, K = 2^7, elimination   1525 row-XORs (1.94 ms) | Grover needs r* = 7.816e+13 iterations (P = 1.000)
+n=150: rank 144, K = 2^6, elimination   2758 row-XORs (4.17 ms) | Grover needs r* = 3.709e+21 iterations (P = 1.000)
+n=200: rank 189, K = 2^11, elimination   3978 row-XORs (8.41 ms) | Grover needs r* = 2.200e+28 iterations (P = 1.000)
+
+written to D:\sonali\Jupyter_Projects\phd\tihai_grover_benchmark\results

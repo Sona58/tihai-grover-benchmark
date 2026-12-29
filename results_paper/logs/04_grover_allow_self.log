@@ -1,0 +1,48 @@
+
+==============================================================================
+Grover resource model | config=USER_allow_self | M=5 | allowed pairs=19
+==============================================================================
+flag construction mode: complement (6 six-control gates per flag per compute pass)
+state-preparation block V (uniform over 5 codes): 2 CX after transpile
+
+==============================================================================
+Part B - exact simulation of the gate-level circuit vs analytic success probability
+==============================================================================
+d=3 r=1 qubits=11: P_sim=0.762048 P_analytic=0.762048 err=2.3e-15 ancillas->0: 1.000000 (0.4s)
+d=3 r=2 qubits=11: P_sim=0.961340 P_analytic=0.961340 err=4.7e-15 ancillas->0: 1.000000 (0.4s)
+d=4 r=1 qubits=15: P_sim=0.649187 P_analytic=0.649187 err=4.3e-15 ancillas->0: 1.000000 (0.3s)
+d=4 r=2 qubits=15: P_sim=0.999913 P_analytic=0.999913 err=1.1e-14 ancillas->0: 1.000000 (0.3s)
+all |P_sim - P_analytic| < 1e-9: True | ancillas clean: True
+
+==============================================================================
+Parts C-E - resources, iteration policies, break-even
+==============================================================================
+d= 3 r_opt=  2 P=0.961 | Toffoli/iter=  234 total(K known)=      487 BBHT iters=   1.1 | classical: BT0=  8.9 BTR=  2.5 DP=  40 | rho*(BTR)=0.0052 | max CX err=2.45e-04
+d= 4 r_opt=  2 P=1.000 | Toffoli/iter=  350 total(K known)=      700 BBHT iters=   1.3 | classical: BT0= 10.4 BTR=  3.6 DP=  60 | rho*(BTR)=0.0052 | max CX err=1.64e-04
+d= 5 r_opt=  2 P=0.962 | Toffoli/iter=  466 total(K known)=      969 BBHT iters=   1.6 | classical: BT0= 11.9 BTR=  4.9 DP=  80 | rho*(BTR)=0.0051 | max CX err=1.23e-04
+d= 6 r_opt=  3 P=0.985 | Toffoli/iter=  582 total(K known)=     1772 BBHT iters=   2.0 | classical: BT0= 13.3 BTR=  6.1 DP= 100 | rho*(BTR)=0.0035 | max CX err=6.57e-05
+d= 7 r_opt=  3 P=0.993 | Toffoli/iter=  698 total(K known)=     2108 BBHT iters=   2.6 | classical: BT0= 14.0 BTR=  7.4 DP= 120 | rho*(BTR)=0.0035 | max CX err=5.48e-05
+d= 8 r_opt=  4 P=0.987 | Toffoli/iter=  814 total(K known)=     3300 BBHT iters=   3.0 | classical: BT0= 15.9 BTR=  8.6 DP= 140 | rho*(BTR)=0.0026 | max CX err=3.52e-05
+d= 9 r_opt=  4 P=0.993 | Toffoli/iter=  930 total(K known)=     3747 BBHT iters=   3.9 | classical: BT0= 16.8 BTR=  9.8 DP= 160 | rho*(BTR)=0.0026 | max CX err=3.09e-05
+d=10 r_opt=  5 P=0.999 | Toffoli/iter= 1046 total(K known)=     5235 BBHT iters=   4.6 | classical: BT0= 17.9 BTR= 11.0 DP= 180 | rho*(BTR)=0.0021 | max CX err=2.19e-05
+
+==============================================================================
+Cross-check: full Qiskit transpile (no-ancilla MCX synthesis) vs V-chain Toffoli model
+==============================================================================
+d=3: transpiled CX/iteration = 938 (depth 2961) | model with ancilla ladder = 1416 (234 Toffoli)  [0.0s]
+
+==============================================================================
+Sensitivity: Grover total cost (classical-check equivalents) if one Toffoli costs c classical checks
+==============================================================================
+classical_cost_per_Toffoli  0.01     0.10     1.00     10.00    100.00   1000.00
+d                                                                               
+3                             False    False    False    False    False    False
+4                             False    False    False    False    False    False
+5                             False    False    False    False    False    False
+6                             False    False    False    False    False    False
+7                             False    False    False    False    False    False
+8                             False    False    False    False    False    False
+9                             False    False    False    False    False    False
+10                            False    False    False    False    False    False
+
+Written to D:\sonali\Jupyter Projects\phd\tihai_benchmark\results

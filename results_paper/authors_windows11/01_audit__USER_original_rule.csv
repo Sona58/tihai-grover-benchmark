@@ -1,0 +1,7 @@
+d,N,K_dp,K_bruteforce,dp_equals_bruteforce,K_reported_manuscript,K_matches_manuscript,marked_fraction_pct,r_manuscript_rule,P_at_r_manuscript,r_opt,P_at_r_opt,proxy_cost_manuscript_rule(r*d),proxy_cost_r_opt(r*d),reported_backtracking_mean,optimal_r_vs_reported_bt
+3,125,9,9,True,9,True,7.2,3,0.8945,2,0.9555,9,6,,
+4,625,27,27,True,27,True,4.32,4,0.9049,3,0.989,16,12,12.0,TIE
+5,3125,81,81,True,81,True,2.592,5,0.9574,4,0.9867,25,20,12.3,backtracking wins
+6,15625,243,243,True,243,True,1.555,6,0.997,6,0.997,36,36,16.6,backtracking wins
+7,78125,729,729,True,729,True,0.933,8,0.9945,8,0.9945,56,56,16.3,backtracking wins
+8,390625,2187,2187,True,2187,True,0.56,10,1.0,10,1.0,80,80,17.8,backtracking wins

@@ -1,0 +1,37 @@
+taal,C,k,convention,"gcd(k,C)",blocked_start_beats_g0
+Teentaal,16,3,E_ends_on_sam,1,[]
+Teentaal,16,3,B_completes_at_boundary,1,[]
+Teentaal,16,9,E_ends_on_sam,1,[]
+Teentaal,16,9,B_completes_at_boundary,1,[]
+Ektaal,12,3,E_ends_on_sam,3,"[0, 2, 3, 5, 6, 8, 9, 11]"
+Ektaal,12,3,B_completes_at_boundary,3,"[1, 2, 4, 5, 7, 8, 10, 11]"
+Ektaal,12,9,E_ends_on_sam,3,"[0, 2, 3, 5, 6, 8, 9, 11]"
+Ektaal,12,9,B_completes_at_boundary,3,"[1, 2, 4, 5, 7, 8, 10, 11]"
+Jhaptaal,10,3,E_ends_on_sam,1,[]
+Jhaptaal,10,3,B_completes_at_boundary,1,[]
+Jhaptaal,10,9,E_ends_on_sam,1,[]
+Jhaptaal,10,9,B_completes_at_boundary,1,[]
+Rupak,7,3,E_ends_on_sam,1,[]
+Rupak,7,3,B_completes_at_boundary,1,[]
+Rupak,7,9,E_ends_on_sam,1,[]
+Rupak,7,9,B_completes_at_boundary,1,[]
+Dadra,6,3,E_ends_on_sam,3,"[0, 2, 3, 5]"
+Dadra,6,3,B_completes_at_boundary,3,"[1, 2, 4, 5]"
+Dadra,6,9,E_ends_on_sam,3,"[0, 2, 3, 5]"
+Dadra,6,9,B_completes_at_boundary,3,"[1, 2, 4, 5]"
+Keherwa,8,3,E_ends_on_sam,1,[]
+Keherwa,8,3,B_completes_at_boundary,1,[]
+Keherwa,8,9,E_ends_on_sam,1,[]
+Keherwa,8,9,B_completes_at_boundary,1,[]
+Deepchandi,14,3,E_ends_on_sam,1,[]
+Deepchandi,14,3,B_completes_at_boundary,1,[]
+Deepchandi,14,9,E_ends_on_sam,1,[]
+Deepchandi,14,9,B_completes_at_boundary,1,[]
+Dhamar,14,3,E_ends_on_sam,1,[]
+Dhamar,14,3,B_completes_at_boundary,1,[]
+Dhamar,14,9,E_ends_on_sam,1,[]
+Dhamar,14,9,B_completes_at_boundary,1,[]
+Jhumra,14,3,E_ends_on_sam,1,[]
+Jhumra,14,3,B_completes_at_boundary,1,[]
+Jhumra,14,9,E_ends_on_sam,1,[]
+Jhumra,14,9,B_completes_at_boundary,1,[]

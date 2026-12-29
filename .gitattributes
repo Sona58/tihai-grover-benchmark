@@ -1,0 +1,4 @@
+# Never rewrite line endings: frozen results are checksummed in MANIFEST.csv.
+* -text
+*.bat text eol=crlf
+*.sh text eol=lf

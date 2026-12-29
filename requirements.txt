@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+matplotlib
+networkx
+psutil
+qiskit>=1.0
+qiskit-aer
+python-sat>=1.8
+pytest

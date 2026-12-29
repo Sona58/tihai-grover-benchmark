@@ -1,0 +1,35 @@
+
+==============================================================================
+Classical baselines | config=USER_original_rule | M=5 | seed=12345 | orderings=2000
+==============================================================================
+spectral radius of the allowed-transition matrix: 3.0000  (K(d) grows like lambda^d; N/K ~ (M/lambda)^d)
+d= 3 N=      125 K=       9 | RS=      41.7 BT0=  14.0 [13.5,14.4] max=49 BTO= 10.8 BTOdet=  4 BT1=  4.7 BTR=  3.0 | DP(adj)=  33 DP(mat)=  53 | Grover proxy r*d=6
+d= 4 N=      625 K=      27 | RS=      92.6 BT0=  14.7 [14.3,15.2] max=51 BTO= 11.6 BTOdet= 12 BT1=  6.2 BTR=  4.5 | DP(adj)=  51 DP(mat)=  81 | Grover proxy r*d=12
+d= 5 N=     3125 K=      81 | RS=     192.9 BT0=  16.5 [16.1,17.0] max=54 BTO= 13.6 BTOdet=  7 BT1=  7.8 BTR=  6.0 | DP(adj)=  66 DP(mat)= 106 | Grover proxy r*d=20
+d= 6 N=    15625 K=     243 | RS=     385.8 BT0=  18.1 [17.7,18.6] max=56 BTO= 15.2 BTOdet= 15 BT1=  9.5 BTR=  7.6 | DP(adj)=  84 DP(mat)= 134 | Grover proxy r*d=36
+d= 7 N=    78125 K=     729 | RS=     750.2 BT0=  19.7 [19.3,20.1] max=55 BTO= 16.5 BTOdet= 10 BT1= 10.8 BTR=  9.0 | DP(adj)=  99 DP(mat)= 159 | Grover proxy r*d=56
+d= 8 N=   390625 K=    2187 | RS=    1428.9 BT0=  21.8 [21.3,22.3] max=62 BTO= 18.2 BTOdet= 18 BT1= 12.4 BTR= 10.5 | DP(adj)= 117 DP(mat)= 187 | Grover proxy r*d=80
+d= 9 N=  1953125 K=    6561 | RS=    2679.2 BT0=  22.3 [21.9,22.8] max=61 BTO= 19.6 BTOdet= 13 BT1= 14.0 BTR= 12.0 | DP(adj)= 132 DP(mat)= 212 | Grover proxy r*d=117
+d=10 N=  9765625 K=   19683 | RS=    4961.5 BT0=  24.2 [23.7,24.6] max=66 BTO= 21.3 BTOdet= 21 BT1= 15.5 BTR= 13.6 | DP(adj)= 150 DP(mat)= 240 | Grover proxy r*d=170
+d=11 N= 48828125 K=   59049 | RS=    9096.0 BT0=  26.2 [25.8,26.7] max=65 BTO= 22.6 BTOdet= 16 BT1= 17.0 BTR= 15.0 | DP(adj)= 165 DP(mat)= 265 | Grover proxy r*d=242
+d=12 N=244140625 K=  177147 | RS=   16538.2 BT0=  27.3 [26.9,27.8] max=66 BTO= 24.8 BTOdet= 24 BT1= 18.7 BTR= 16.5 | DP(adj)= 183 DP(mat)= 293 | Grover proxy r*d=348
+
+==============================================================================
+Instance-to-instance variation on random transition graphs
+==============================================================================
+              n  K_median  BT0_mean_median  BT0_mean_max  BTR_mean_median  BTR_mean_max  DP_adj_median  Grover_proxy_median  Grover_proxy_min  frac_instances_where_proxyGrover<BT0  frac_instances_where_proxyGrover<BTR  frac_instances_where_proxyGrover<DP
+M density d                                                                                                                                                                                                                                                   
+5 0.4     4  10       8.5            16.03         45.85             6.19         11.78           39.0                 24.0                16                                   0.0                                   0.0                                  0.8
+          6  10      33.5            23.14         71.41            10.91         20.14           65.0                102.0                48                                   0.0                                   0.0                                  0.2
+          8  10     136.5            27.98         99.52            15.45         28.56           90.5                348.0               120                                   0.0                                   0.0                                  0.0
+  0.6     4  10      19.5            13.31         32.92             5.18         10.92           46.0                 16.0                12                                   0.5                                   0.0                                  1.0
+          6  10     108.5            17.56         67.68             9.06         19.40           75.5                 54.0                36                                   0.0                                   0.0                                  0.7
+          8  10     650.5            21.41        173.28            12.68         28.75          106.0                152.0                80                                   0.0                                   0.0                                  0.2
+8 0.4     4  10      22.5            36.76         59.24             7.46          9.51           75.5                 40.0                24                                   0.2                                   0.0                                  1.0
+          6  10     182.5            43.94         71.98            12.76         16.87          126.0                177.0                90                                   0.0                                   0.0                                  0.2
+          8  10    1537.5            48.94         78.66            17.93         23.14          175.0                660.0               280                                   0.0                                   0.0                                  0.0
+  0.6     4  10      74.0            19.77         26.47             5.35          6.05          109.5                 22.0                16                                   0.5                                   0.0                                  1.0
+          6  10    1350.0            24.73         34.19             8.80         10.51          181.5                 63.0                42                                   0.0                                   0.0                                  1.0
+          8  10   24889.0            27.17         35.41            12.41         14.98          253.5                160.0                96                                   0.0                                   0.0                                  0.8
+
+Done in 43.7s. Files in D:\sonali\Jupyter Projects\phd\tihai_benchmark\results

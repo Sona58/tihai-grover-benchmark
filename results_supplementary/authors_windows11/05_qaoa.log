@@ -1,0 +1,54 @@
+
+==============================================================================
+Step 1 - Pauli-term counts vs Table 5 of the first manuscript (all-pairs encoding)
+==============================================================================
+match k=2 s=2 qubits= 20: Z= 20 ZZ= 50 total=  70  (Table 5: 70)  OK
+match k=2 s=3 qubits= 30: Z= 30 ZZ= 75 total= 105  (Table 5: 105)  OK
+match k=3 s=2 qubits= 30: Z= 30 ZZ= 90 total= 120  (Table 5: 120)  OK
+match k=3 s=3 qubits= 45: Z= 45 ZZ=135 total= 180  (Table 5: 180)  OK
+ full k=2 s=4 qubits= 40: Z= 40 ZZ=250 total= 290  (Table 5: 290)  OK
+ full k=3 s=3 qubits= 45: Z= 45 ZZ=285 total= 330  (Table 5: 330)  OK
+Reconstruction reproduces Table 5 exactly: True
+
+==============================================================================
+Validation 1 - QUBO polynomial vs Ising form on random bit strings
+==============================================================================
+max |E_QUBO - E_Ising| over 200 random states (k=2,s=3, n=30): 3.98e-13
+
+==============================================================================
+Validation 2 - closed-form p=1 energy vs exact statevector (random dense Ising, n=8..12)
+==============================================================================
+max abs error random instances: 1.6930901125533637e-15
+k=2,s=2 (n=20) gamma=0.07 beta=0.4: exact=245.1025992382 closed form=245.1025992382 err=3.4e-13
+k=2,s=2 (n=20) gamma=0.15 beta=0.9: exact=177.8367137842 closed form=177.8367137842 err=2.0e-13
+k=2,s=2 (n=20) gamma=0.3 beta=0.25: exact=159.5617774424 closed form=159.5617774424 err=4.0e-13
+closed form validated: True
+k=2,s=2: min over all 2^20 states = -0.3636 ; feasible optimum = -0.3636
+
+==============================================================================
+Steps 2-4 - encodings, graph statistics, MPS bond bound, closed-form p=1 energy and its cost
+==============================================================================
+k=2 s=4 all_pairs n= 40 terms=  290 links= 1 | log2 MPS bond bound seg/pos/rcm = 20/12/12 tw<= 14 | closed-form p=1 eval 0.5 ms | within-encoding energy gain 0.136
+k=3 s=3 all_pairs n= 45 terms=  330 links= 3 | log2 MPS bond bound seg/pos/rcm = 22/17/17 tw<= 22 | closed-form p=1 eval 0.6 ms | within-encoding energy gain 0.603
+k=3 s=3 chain     n= 45 terms=  315 links= 2 | log2 MPS bond bound seg/pos/rcm = 15/17/17 tw<= 15 | closed-form p=1 eval 0.5 ms | within-encoding energy gain 0.084
+k=3 s=3 star      n= 45 terms=  315 links= 2 | log2 MPS bond bound seg/pos/rcm = 22/17/17 tw<= 15 | closed-form p=1 eval 0.5 ms | within-encoding energy gain 0.092
+k=3 s=4 all_pairs n= 60 terms=  465 links= 3 | log2 MPS bond bound seg/pos/rcm = 30/17/17 tw<= 29 | closed-form p=1 eval 0.8 ms | within-encoding energy gain 0.623
+k=3 s=4 chain     n= 60 terms=  445 links= 2 | log2 MPS bond bound seg/pos/rcm = 20/17/19 tw<= 20 | closed-form p=1 eval 0.7 ms | within-encoding energy gain 0.086
+k=3 s=4 star      n= 60 terms=  445 links= 2 | log2 MPS bond bound seg/pos/rcm = 29/17/19 tw<= 20 | closed-form p=1 eval 0.7 ms | within-encoding energy gain 0.092
+k=4 s=4 all_pairs n= 80 terms=  660 links= 6 | log2 MPS bond bound seg/pos/rcm = 40/22/22 tw<= 40 | closed-form p=1 eval 1.5 ms | within-encoding energy gain 0.149
+k=4 s=4 chain     n= 80 terms=  600 links= 3 | log2 MPS bond bound seg/pos/rcm = 20/22/24 tw<= 24 | closed-form p=1 eval 1.1 ms | within-encoding energy gain 0.063
+k=4 s=4 star      n= 80 terms=  600 links= 3 | log2 MPS bond bound seg/pos/rcm = 29/22/22 tw<= 23 | closed-form p=1 eval 1.0 ms | within-encoding energy gain 0.102
+k=6 s=4 all_pairs n=120 terms= 1110 links=15 | log2 MPS bond bound seg/pos/rcm = 60/32/32 tw<= 59 | closed-form p=1 eval 4.8 ms | within-encoding energy gain 0.207
+k=6 s=4 chain     n=120 terms=  910 links= 5 | log2 MPS bond bound seg/pos/rcm = 20/32/27 tw<= 29 | closed-form p=1 eval 3.0 ms | within-encoding energy gain 0.151
+k=6 s=4 star      n=120 terms=  910 links= 5 | log2 MPS bond bound seg/pos/rcm = 29/32/32 tw<= 23 | closed-form p=1 eval 5.6 ms | within-encoding energy gain 0.111
+k=9 s=4 all_pairs n=180 terms= 1935 links=36 | log2 MPS bond bound seg/pos/rcm = 90/47/47 tw<= 87 | closed-form p=1 eval 19.0 ms | within-encoding energy gain 0.543
+k=9 s=4 chain     n=180 terms= 1375 links= 8 | log2 MPS bond bound seg/pos/rcm = 20/47/27 tw<= 34 | closed-form p=1 eval 13.0 ms | within-encoding energy gain 0.308
+k=9 s=4 star      n=180 terms= 1375 links= 8 | log2 MPS bond bound seg/pos/rcm = 29/47/62 tw<= 20 | closed-form p=1 eval 13.4 ms | within-encoding energy gain 0.117
+
+==============================================================================
+Step 5 - exact statevector QAOA quality on k=2,s=2 (20 qubits)
+==============================================================================
+feasible states (one-hot, equal segments, Sam ok): 5 of 1048576
+p=1: <C>=112.097 (uniform 171.018, ground -0.364) gain=0.344 P(feasible)=0.0000  P(ground)=0.0000
+
+Written to D:\sonali\Jupyter Projects\phd\tihai_benchmark\results

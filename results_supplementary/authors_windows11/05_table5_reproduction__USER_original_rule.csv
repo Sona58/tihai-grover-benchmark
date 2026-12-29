@@ -1,0 +1,7 @@
+hamiltonian,k,s,qubits,Z_terms,ZZ_terms,pauli_terms,table5_value,matches
+match,2,2,20,20,50,70,70,True
+match,2,3,30,30,75,105,105,True
+match,3,2,30,30,90,120,120,True
+match,3,3,45,45,135,180,180,True
+full,2,4,40,40,250,290,290,True
+full,3,3,45,45,285,330,330,True

@@ -1,0 +1,22 @@
+{
+  "title": "Grover search versus structure-exploiting classical algorithms for rule-based music generation: code and data",
+  "upload_type": "software",
+  "description": "<p>Code, configuration files and frozen results for a gate-level benchmark of Grover search against structure-exploiting classical algorithms on Hindustani Tihai phrase generation and on Boolean composition rules. Includes the exact corpus code, a verified gate-level Grover circuit and resource model, classical baselines with confidence intervals, a CDCL-solver comparison, tests, and a SHA-256 manifest of the results used in the associated article.</p>",
+  "creators": [
+    {"name": "Chawla, Sonali", "affiliation": "Sushant University"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "keywords": [
+    "Grover search",
+    "quantum problem solving",
+    "resource estimation",
+    "Hindustani music",
+    "tabla",
+    "rule-based music generation",
+    "negative result"
+  ],
+  "notes": "Frozen results are in results_paper/ with provenance in results_paper/PROVENANCE.md and checksums in MANIFEST.csv."
+}

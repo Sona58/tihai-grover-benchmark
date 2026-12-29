@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it using the metadata below and the associated article."
+title: "Grover search versus structure-exploiting classical algorithms for rule-based music generation: code and data"
+type: software
+version: 1.0.0
+date-released: "2026-12-29"
+license: MIT
+repository-code: "https://github.com/Sona58/tihai-grover-benchmark"
+authors:
+  - family-names: "Chawla"
+    given-names: "Sonali"
+    affiliation: "Sushant University"
+    orcid: "https://orcid.org/0000-0002-2580-4342"
+keywords:
+  - Grover search
+  - quantum problem solving
+  - resource estimation
+  - Hindustani music
+  - tabla
+  - rule-based music generation
+abstract: >-
+  Code, configuration and frozen results for a gate-level benchmark of Grover search against structure-exploiting
+  classical algorithms (reverse construction, dynamic programming, Gaussian elimination, conflict-driven SAT solving) on
+  Hindustani Tihai phrase generation and on Boolean composition rules.
+preferred-citation:
+  type: article
+  title: "Grover search versus structure-exploiting classical algorithms for rule-based music generation: a gate-level negative benchmark on Tihai phrases and Boolean composition rules"
+  journal: "Quantum Machine Intelligence"
+  status: submitted
+  authors:
+    - family-names: "Chawla"
+      given-names: "Sonali"
+    - family-names: "Kumari"
+      given-names: "Urvashi"
+    - family-names: "Rai"
+      given-names: "Dinesh"

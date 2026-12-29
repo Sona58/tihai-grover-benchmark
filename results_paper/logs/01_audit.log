@@ -1,0 +1,17 @@
+
+==============================================================================
+Audit with config: USER_original_rule  (M=5, allowed pairs=15)
+==============================================================================
+ d       N      K   K_bf r_m  P(r_m)  r*   P(r*)  r_m*d  r*·d  BTrep  verdict
+ 3     125      9      9   3  0.8945   2  0.9555      9     6   None  
+ 4     625     27     27   4  0.9049   3   0.989     16    12   12.0  TIE
+ 5    3125     81     81   5  0.9574   4  0.9867     25    20   12.3  backtracking wins
+ 6   15625    243    243   6   0.997   6   0.997     36    36   16.6  backtracking wins
+ 7   78125    729    729   8  0.9945   8  0.9945     56    56   16.3  backtracking wins
+ 8  390625   2187   2187  10     1.0  10     1.0     80    80   17.8  backtracking wins
+
+Checks:
+  DP count == brute force for all d: True
+  K(d) reproduces manuscript Table 1 : True
+
+written: D:\sonali\Jupyter Projects\phd\tihai_benchmark\results\01_audit__USER_original_rule.csv

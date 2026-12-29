@@ -1,0 +1,217 @@
+{
+ "Teentaal": {
+  "beats": 16,
+  "vibhag_structure": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "sam": 0,
+  "khali": 8,
+  "theka": [
+   "Dha",
+   "Dhin",
+   "Dhin",
+   "Dha",
+   "Dha",
+   "Dhin",
+   "Dhin",
+   "Dha",
+   "Na",
+   "Tin",
+   "Tin",
+   "Na",
+   "Dha",
+   "Tin",
+   "Dhin",
+   "Dha"
+  ]
+ },
+ "Ektal": {
+  "beats": 12,
+  "vibhag_structure": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "sam": 0,
+  "khali": 6,
+  "theka": [
+   "Dhin",
+   "Dhin",
+   "Dha",
+   "Ge",
+   "Ti",
+   "Na",
+   "Ke",
+   "Ta",
+   "Dhin",
+   "Ge",
+   "Na",
+   "Tin"
+  ]
+ },
+ "Jhaptal": {
+  "beats": 10,
+  "vibhag_structure": [
+   2,
+   3,
+   2,
+   3
+  ],
+  "sam": 0,
+  "khali": 5,
+  "theka": [
+   "Dhin",
+   "Na",
+   "Dhin",
+   "Dhin",
+   "Na",
+   "Tin",
+   "Na",
+   "Dhin",
+   "Dhin",
+   "Na"
+  ]
+ },
+ "Rupak": {
+  "beats": 7,
+  "vibhag_structure": [
+   3,
+   2,
+   2
+  ],
+  "sam": 0,
+  "khali": null,
+  "theka": [
+   "Tin",
+   "Tin",
+   "Na",
+   "Dhin",
+   "Na",
+   "Dhin",
+   "Na"
+  ]
+ },
+ "Dadra": {
+  "beats": 6,
+  "vibhag_structure": [
+   3,
+   3
+  ],
+  "sam": 0,
+  "khali": 3,
+  "theka": [
+   "Dha",
+   "Dhin",
+   "Na",
+   "Na",
+   "Ti",
+   "Na"
+  ]
+ },
+ "Keherwa": {
+  "beats": 8,
+  "vibhag_structure": [
+   4,
+   4
+  ],
+  "sam": 0,
+  "khali": null,
+  "theka": [
+   "Dha",
+   "Ge",
+   "Na",
+   "Ti",
+   "Na",
+   "Ke",
+   "Dhin",
+   "Na"
+  ]
+ },
+ "Deepchandi": {
+  "beats": 14,
+  "vibhag_structure": [
+   3,
+   4,
+   3,
+   4
+  ],
+  "sam": 0,
+  "khali": 7,
+  "theka": [
+   "Dha",
+   "Dhin",
+   "Na",
+   "Dha",
+   "Tin",
+   "Na",
+   "Ke",
+   "Tin",
+   "Dhin",
+   "Na",
+   "Dhin",
+   "Na",
+   "Na",
+   "Tin"
+  ]
+ },
+ "Dhamar": {
+  "beats": 14,
+  "vibhag_structure": [
+   5,
+   2,
+   3,
+   4
+  ],
+  "sam": 0,
+  "khali": 5,
+  "theka": [
+   "Ke",
+   "Dhin",
+   "Ta",
+   "Dhin",
+   "Ta",
+   "Dha",
+   "-",
+   "Ge",
+   "Ti",
+   "Ta",
+   "-",
+   "Dha"
+  ]
+ },
+ "Jhumra": {
+  "beats": 14,
+  "vibhag_structure": [
+   3,
+   4,
+   3,
+   4
+  ],
+  "sam": 0,
+  "khali": 7,
+  "theka": [
+   "Dhin",
+   "-",
+   "Dha",
+   "Ti",
+   "Na",
+   "-",
+   "Tin",
+   "Na",
+   "-",
+   "Ke",
+   "Ta",
+   "Dhin",
+   "Na",
+   "-",
+   "Dha",
+   "Ge"
+  ]
+ }
+}

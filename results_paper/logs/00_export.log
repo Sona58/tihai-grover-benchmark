@@ -1,0 +1,38 @@
+loaded T from corpus.build_transition_matrix: shape (5, 5); total = 92
+T matrix (rows = from, cols = to):
+           Dha     Dhin       Na      Tin        -
+  Dha   -0.091   -0.364   -0.091   -0.182   -0.091
+ Dhin   -0.364   -0.455   -1.000    0.400   -0.091
+   Na   -0.182   -0.455   -0.182   -0.364   -0.273
+  Tin    0.400   -0.182   -0.455   -0.182    0.400
+    -   -0.273    0.400    0.400   -0.091    0.400
+zero entries in T: 0 | negative: 19 | positive: 6
+
+wrote D:\sonali\Jupyter Projects\phd\tihai_benchmark\config\predicate_user.json   (15 allowed pairs)
+wrote D:\sonali\Jupyter Projects\phd\tihai_benchmark\config\predicate_user_allow_self.json   (19 allowed pairs)
+wrote D:\sonali\Jupyter Projects\phd\tihai_benchmark\config\user_theka_sequences.json  (9 entries)
+taals found: Teentaal, Ektal, Jhaptal, Rupak, Dadra, Keherwa, Deepchandi, Dhamar, Jhumra
+
+Corpus audit (theka length vs declared beats, vibhag sum, repeats, bols outside the 5-symbol vocabulary):
+taal        beats len(theka) sum(vibhag) repeats  outside-vocab bols
+Teentaal       16         16          16       4  -                   
+Ektal          12         12          12       1  Ge Ke Ta Ti         
+Jhaptal        10         10          10       2  -                   
+Rupak           7          7           7       1  -                   
+Dadra           6          6           6       1  Ti                  
+Keherwa         8          8           8       0  Ge Ke Ti            
+Deepchandi     14         14          14       1  Ke                  
+Dhamar         14         12          14       0  Ge Ke Ta Ti           <-- LENGTH != BEATS
+Jhumra         14         16          14       0  Ge Ke Ta Ti           <-- LENGTH != BEATS
+(adjacent repeats such as Dhin-Dhin occur in the theka itself, yet rule (ii) forbids them in generated phrases)
+
+K(d) from your predicate (brute force) vs Table 1 of the first manuscript:
+  d=3: K=    9   Table 1:     9   OK
+  d=4: K=   27   Table 1:    27   OK
+  d=5: K=   81   Table 1:    81   OK
+  d=6: K=  243   Table 1:   243   OK
+  d=7: K=  729   Table 1:   729   OK
+  d=8: K= 2187   Table 1:  2187   OK
+exported config reproduces your brute-force K(d): True
+
+K(d) reproduces Table 1: True

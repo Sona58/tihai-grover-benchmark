@@ -1,0 +1,11 @@
+# Exact versions of the authors' Windows 11 run (Python 3.15.2). Use requirements.txt for a fresh install.
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+networkx==3.7
+psutil==7.2.2
+qiskit==2.6.3
+qiskit-aer==0.18.4
+# Section 6 (script 08) CDCL baseline; the frozen results in results_paper/sandbox_linux were produced with python-sat 1.9.dev27
+python-sat

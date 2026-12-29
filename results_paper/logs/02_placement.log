@@ -1,0 +1,35 @@
+
+==============================================================================
+Tihai/Chakradhar placement: brute force vs closed form (g = 0, bedum)
+==============================================================================
+closed-form criterion agrees with beat-by-beat simulation everywhere: True
+
+==============================================================================
+Blocked start beats (g = 0)
+==============================================================================
+Ektaal      C=12 k=3 E_ends_on_sam            blocked p = [0, 2, 3, 5, 6, 8, 9, 11]
+Ektaal      C=12 k=3 B_completes_at_boundary  blocked p = [1, 2, 4, 5, 7, 8, 10, 11]
+Ektaal      C=12 k=9 E_ends_on_sam            blocked p = [0, 2, 3, 5, 6, 8, 9, 11]
+Ektaal      C=12 k=9 B_completes_at_boundary  blocked p = [1, 2, 4, 5, 7, 8, 10, 11]
+Dadra       C=6  k=3 E_ends_on_sam            blocked p = [0, 2, 3, 5]
+Dadra       C=6  k=3 B_completes_at_boundary  blocked p = [1, 2, 4, 5]
+Dadra       C=6  k=9 E_ends_on_sam            blocked p = [0, 2, 3, 5]
+Dadra       C=6  k=9 B_completes_at_boundary  blocked p = [1, 2, 4, 5]
+
+Taals with gcd(k,C)=1 have NO blocked start beat for either convention: True
+
+==============================================================================
+With a free gap g, is every start beat solvable (k=3 and k=9)?
+==============================================================================
+every start beat solvable once a gap is allowed: True
+
+==============================================================================
+Worked example (Ektaal, C=12, k=3, g=0, convention E: last stroke on Sam)
+==============================================================================
+start beat p=4: solutions d in 1..12 -> [3, 7, 11]
+start beat p=5: solutions d in 1..12 -> NONE (3 does not divide 1-p = -4)
+
+Timeline for p=4, d=3: repetitions occupy beats [[4, 5, 6], [7, 8, 9], [10, 11, 0]]; last stroke on beat 12 = 0 (mod 12)  -> Sam reached.
+Under convention B the SAME start beat p=4 is blocked/unblocked differently: blocked p for B = [1, 2, 4, 5, 7, 8, 10, 11]
+
+written: D:\sonali\Jupyter Projects\phd\tihai_benchmark\results\02_placement_all.csv and D:\sonali\Jupyter Projects\phd\tihai_benchmark\results\02_placement_summary.csv

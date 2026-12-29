@@ -1,0 +1,20 @@
+# outputs of new runs (frozen paper results live in results_paper/)
+results/*
+!results/.gitkeep
+logs/*
+!logs/.gitkeep
+results_bundle.zip
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

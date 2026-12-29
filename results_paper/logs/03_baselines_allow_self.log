@@ -1,0 +1,15 @@
+
+==============================================================================
+Classical baselines | config=USER_allow_self | M=5 | seed=12345 | orderings=2000
+==============================================================================
+spectral radius of the allowed-transition matrix: 3.8921  (K(d) grows like lambda^d; N/K ~ (M/lambda)^d)
+d= 3 N=      125 K=      15 | RS=      25.0 BT0=   9.6 [9.3,9.8] max=23 BTO=  6.9 BTOdet=  3 BT1=  3.0 BTR=  2.5 | DP(adj)=  40 DP(mat)=  52 | Grover proxy r*d=6
+d= 4 N=      625 K=      59 | RS=      42.4 BT0=  10.3 [10.1,10.6] max=25 BTO=  8.2 BTOdet=  4 BT1=  4.2 BTR=  3.7 | DP(adj)=  60 DP(mat)=  78 | Grover proxy r*d=8
+d= 5 N=     3125 K=     230 | RS=      67.9 BT0=  12.0 [11.7,12.2] max=27 BTO=  9.3 BTOdet=  5 BT1=  5.5 BTR=  4.9 | DP(adj)=  80 DP(mat)= 104 | Grover proxy r*d=10
+d= 6 N=    15625 K=     895 | RS=     104.7 BT0=  13.0 [12.8,13.2] max=29 BTO= 10.8 BTOdet=  6 BT1=  6.9 BTR=  6.2 | DP(adj)= 100 DP(mat)= 130 | Grover proxy r*d=18
+d= 7 N=    78125 K=    3483 | RS=     157.0 BT0=  14.3 [14.1,14.5] max=30 BTO= 12.0 BTOdet=  7 BT1=  8.0 BTR=  7.4 | DP(adj)= 120 DP(mat)= 156 | Grover proxy r*d=21
+d= 8 N=   390625 K=   13556 | RS=     230.5 BT0=  15.8 [15.5,16.0] max=35 BTO= 13.3 BTOdet=  8 BT1=  9.4 BTR=  8.6 | DP(adj)= 140 DP(mat)= 182 | Grover proxy r*d=32
+d= 9 N=  1953125 K=   52761 | RS=     333.2 BT0=  17.0 [16.7,17.2] max=33 BTO= 14.7 BTOdet=  9 BT1= 10.8 BTR=  9.9 | DP(adj)= 160 DP(mat)= 208 | Grover proxy r*d=36
+d=10 N=  9765625 K=  205349 | RS=     475.6 BT0=  18.2 [17.9,18.4] max=35 BTO= 16.0 BTOdet= 10 BT1= 11.9 BTR= 11.1 | DP(adj)= 180 DP(mat)= 234 | Grover proxy r*d=50
+
+Done in 6.3s. Files in D:\sonali\Jupyter Projects\phd\tihai_benchmark\results

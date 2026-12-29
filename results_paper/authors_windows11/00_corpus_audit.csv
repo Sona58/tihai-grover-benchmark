@@ -1,0 +1,10 @@
+taal,declared_beats,len_theka,sum_vibhag,adjacent_repeats_in_theka,bols_outside_vocab,flags
+Teentaal,16,16,16,4,,
+Ektal,12,12,12,1,Ge Ke Ta Ti,
+Jhaptal,10,10,10,2,,
+Rupak,7,7,7,1,,
+Dadra,6,6,6,1,Ti,
+Keherwa,8,8,8,0,Ge Ke Ti,
+Deepchandi,14,14,14,1,Ke,
+Dhamar,14,12,14,0,Ge Ke Ta Ti,LENGTH != BEATS
+Jhumra,14,16,14,0,Ge Ke Ta Ti,LENGTH != BEATS

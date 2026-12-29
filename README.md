@@ -4,7 +4,7 @@ Code, configuration and frozen results for a gate-level benchmark of **Grover se
 algorithms** on rule-based music generation: choosing the bols of a Hindustani **Tihai** phrase, and re-examining the Boolean
 composition rules of an earlier published Grover scheme (Kirke, 2019).
 
-<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25766293.svg)](https://doi.org/10.5281/zenodo.25766293) -->
 <!-- [![tests](https://github.com/Sona58/tihai-grover-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/Sona58/tihai-grover-benchmark/actions) -->
 
 ## What this repository shows

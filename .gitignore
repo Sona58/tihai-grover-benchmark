@@ -4,6 +4,7 @@ results/*
 logs/*
 !logs/.gitkeep
 results_bundle.zip
+docs/RELEASE_CHECKLIST.md
 
 # python
 __pycache__/

@@ -1,4 +1,4 @@
-# tihai-grover-benchmark
+# Tihai Grover Benchmark
 
 Code, configuration and frozen results for a gate-level benchmark of **Grover search against structure-exploiting classical
 algorithms** on rule-based music generation: choosing the bols of a Hindustani **Tihai** phrase, and re-examining the Boolean
@@ -30,10 +30,10 @@ src/                     shared code: predicate, Grover helpers, classical algor
 scripts/                 numbered experiment scripts 00-08 + exporter + manifest tool
 scripts/supplementary/   QAOA closed-form scripts (not used in the article)
 tests/                   pytest suite (a few seconds)
-results_paper/           FROZEN results behind the article (authors' Windows run; Linux run for scripts 07-08) + PROVENANCE.md
+results_paper/           FROZEN results behind the article (authors' Windows run) + PROVENANCE.md
 results_supplementary/   frozen outputs of the supplementary scripts
 results/, logs/          where new runs write (git-ignored)
-docs/                    results guide, release checklist
+docs/                    results guide
 legacy/                  earlier exploratory scripts (provenance only)
 MANIFEST.csv             SHA-256 of every frozen result, configuration and corpus file
 ```

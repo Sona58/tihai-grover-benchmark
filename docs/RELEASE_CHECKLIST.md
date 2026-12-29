@@ -5,12 +5,6 @@ version. Do the steps in this order.
 
 ## 1. Before you push
 
-- [ ] Replace every placeholder in `LICENSE` (copyright holder), `CITATION.cff` (authors, repository URL, release date),
-      `.zenodo.json` (creators, affiliation), `README.md` (badge URLs) and `CHANGELOG.md` (date). Search for `[` and `YYYY`.
-- [ ] Confirm the licence is the one you want (MIT is a default, not a decision made for you).
-- [ ] **Replace `results_paper/sandbox_linux/` with your own run of scripts 07 and 08** (`bash run_all.sh` or `run_all.bat`, then copy
-      `results/07_*.csv`, `results/08_*.csv` and `logs/08_kirke.log`), update `results_paper/PROVENANCE.md`, and run
-      `python scripts/make_manifest.py`. If numbers changed, rebuild the manuscript with the updated files.
 - [ ] `pytest -q` passes; one full `run_all` completes on a clean clone.
 - [ ] Decide whether to publish the manuscript source. This repository deliberately contains no manuscript text.
 - [ ] No private data or credentials in the tree (`git status`, `git ls-files`).
@@ -22,7 +16,7 @@ git init
 git add -A
 git commit -m "Initial commit: code, corpus, frozen results"
 git branch -M main
-git remote add origin https://github.com/[GITHUB-USER]/tihai-grover-benchmark.git
+git remote add origin https://github.com/Sona58/tihai-grover-benchmark.git
 git push -u origin main
 ```
 
